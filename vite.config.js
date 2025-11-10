@@ -1,0 +1,34 @@
+import { resolve } from 'path'
+import { defineConfig } from 'vite'
+
+export default defineConfig({
+  build: {
+    rollupOptions: {
+      input: {
+        main: resolve(__dirname, 'index.html'),
+        about: resolve(__dirname, 'about.html'),
+        'commercial-fences': resolve(__dirname, 'commercial-fences.html'),
+        contact: resolve(__dirname, 'contact.html'),
+        'fence-hardware': resolve(__dirname, 'fence-hardware.html'),
+        gallery: resolve(__dirname, 'gallery.html'),
+        'gallery-commercial': resolve(__dirname, 'gallery-commercial.html'),
+        'gallery-industrial': resolve(__dirname, 'gallery-industrial.html'),
+        'gallery-playground': resolve(__dirname, 'gallery-playground.html'),
+        'gallery-pool': resolve(__dirname, 'gallery-pool.html'),
+        'gallery-residential': resolve(__dirname, 'gallery-residential.html'),
+        'gallery-sports': resolve(__dirname, 'gallery-sports.html'),
+        'garden-fencing': resolve(__dirname, 'garden-fencing.html'),
+        'industrial-fencing': resolve(__dirname, 'industrial-fencing.html'),
+        installation: resolve(__dirname, 'installation.html'),
+        'playground-fencing': resolve(__dirname, 'playground-fencing.html'),
+        'pool-fencing': resolve(__dirname, 'pool-fencing.html'),
+        products: resolve(__dirname, 'products.html'),
+        quote: resolve(__dirname, 'quote.html'),
+        'residential-fences': resolve(__dirname, 'residential-fences.html'),
+        'security-fencing': resolve(__dirname, 'security-fencing.html'),
+        'sports-fencing': resolve(__dirname, 'sports-fencing.html'),
+        'temporary-fencing': resolve(__dirname, 'temporary-fencing.html'),
+      },
+    },
+  },
+})
