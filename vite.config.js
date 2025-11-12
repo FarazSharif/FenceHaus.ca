@@ -1,7 +1,40 @@
 import { resolve } from 'path'
 import { defineConfig } from 'vite'
+import imageminMozjpeg from 'imagemin-mozjpeg'
+import imageminPngquant from 'imagemin-pngquant'
+import imageminWebp from 'imagemin-webp'
+import viteImagemin from '@vheemstra/vite-plugin-imagemin'
+import viteCompression from 'vite-plugin-compression'
 
 export default defineConfig({
+  plugins: [
+    viteImagemin({
+      plugins: {
+        jpg: imageminMozjpeg({
+          quality: 82,
+        }),
+        png: imageminPngquant({
+          quality: [0.8, 0.9],
+        }),
+      },
+      makeWebp: {
+        plugins: {
+          jpg: imageminWebp({
+            quality: 82,
+          }),
+          png: imageminWebp({
+            quality: 82,
+          }),
+        },
+      },
+    }),
+    viteCompression({
+      algorithm: 'gzip',
+      ext: '.gz',
+      threshold: 1024,
+      deleteOriginFile: false,
+    }),
+  ],
   build: {
     rollupOptions: {
       input: {
@@ -28,6 +61,13 @@ export default defineConfig({
         'security-fencing': resolve(__dirname, 'security-fencing.html'),
         'sports-fencing': resolve(__dirname, 'sports-fencing.html'),
         'temporary-fencing': resolve(__dirname, 'temporary-fencing.html'),
+      },
+    },
+    minify: 'terser',
+    terserOptions: {
+      compress: {
+        drop_console: true,
+        drop_debugger: true,
       },
     },
   },
