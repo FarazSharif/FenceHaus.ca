@@ -80,9 +80,6 @@ body {
   width: auto;
   display: block;
   transition: all 0.3s ease;
-  background-color: #1A1A1A;
-  padding: 5px 10px;
-  border-radius: 4px;
 }
 
 .logo a:hover .logo-img {
