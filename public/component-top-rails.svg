@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#dcded7"/></pattern>
+    <linearGradient id="black" x2="0" y2="1"><stop stop-color="#202827"/><stop offset=".42" stop-color="#53605d"/><stop offset="1" stop-color="#141919"/></linearGradient>
+    <linearGradient id="zinc" x2="0" y2="1"><stop stop-color="#8b9b9a"/><stop offset=".42" stop-color="#e6edeb"/><stop offset="1" stop-color="#829492"/></linearGradient>
+  </defs>
+  <path fill="#f2f3ee" d="M0 0h640v400H0z"/><path fill="url(#grid)" d="M24 24h592v352H24z"/>
+  <g fill="none" stroke="#9ba39c" stroke-dasharray="5 5"><path d="M60 200h520M480 48v305"/></g>
+  <g stroke="#202827" stroke-width="2">
+    <path fill="url(#black)" d="M130 84h350v56H130c-27 0-27-56 0-56z"/><ellipse fill="#596461" cx="480" cy="112" rx="19" ry="28"/><ellipse fill="#171d1c" cx="480" cy="112" rx="13" ry="21"/>
+    <path fill="url(#zinc)" d="M130 226h350v56H130c-27 0-27-56 0-56z"/><ellipse fill="#d8e2df" cx="480" cy="254" rx="19" ry="28"/><ellipse fill="#556463" cx="480" cy="254" rx="13" ry="21"/>
+  </g>
+  <g fill="#253430" font-family="sans-serif" font-size="16" font-weight="bold" letter-spacing="2"><text x="114" y="169">BLACK TOP RAIL</text><text x="114" y="311">GALVANIZED TOP RAIL</text></g>
+</svg>
