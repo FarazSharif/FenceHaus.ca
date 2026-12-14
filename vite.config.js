@@ -40,6 +40,8 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         about: resolve(__dirname, 'about.html'),
+        blog: resolve(__dirname, 'blog.html'),
+        'blog-how-to-find-a-fencing-contractor-in-toronto': resolve(__dirname, 'blog/how-to-find-a-fencing-contractor-in-toronto.html'),
         'commercial-fences': resolve(__dirname, 'commercial-fences.html'),
         contact: resolve(__dirname, 'contact.html'),
         'fence-hardware': resolve(__dirname, 'fence-hardware.html'),
