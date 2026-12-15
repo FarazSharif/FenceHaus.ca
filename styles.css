@@ -3185,3 +3185,31 @@ body {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.install-links {
+  padding: 20px 0;
+  border-top: 1px solid #e2e5df;
+  background: #f7f8f5;
+}
+
+.install-links ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.82rem;
+}
+
+.install-links a {
+  color: #52615b;
+  text-decoration: none;
+}
+
+.install-links a:hover,
+.install-links a:focus-visible {
+  color: #8f3d2c;
+  text-decoration: underline;
+}
